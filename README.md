@@ -1,3 +1,0 @@
-# CoffeeLake Docs
-
-> In construction.
