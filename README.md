@@ -1,1 +1,3 @@
-# CoffeeLake
+# CoffeeLake Docs
+
+> In construction.
